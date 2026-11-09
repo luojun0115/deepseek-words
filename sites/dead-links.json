@@ -1,7 +1,700 @@
 {
-  "_note": "站外导航死链检测结果，由 scripts/check-links.mjs 生成（GitHub Actions 每周一自动跑并回提本文件），勿手改。status=dead/unreachable 的站在墙上标「404」角标；blocked 多为反爬拦截，不标。ranFrom=local 的结果仅供预跑，本地 unreachable 可能是墙外拦截。",
-  "ranFrom": "pending",
-  "checkedAt": null,
-  "results": [],
-  "dead": []
+  "_note": "站外导航死链检测结果，由 scripts/check-links.mjs（npm run links）生成，Actions 每周一自动跑并回提本文件，勿手改。status=dead/unreachable 的站在墙上标「404」角标；blocked 多为反爬拦截，不标。本地跑只会写 dead-links.local.json，不会动本文件。",
+  "ranFrom": "github-actions",
+  "checkedAt": "2026-11-09",
+  "results": [
+    {
+      "slug": "arxiv",
+      "name": "arXiv",
+      "url": "https://arxiv.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "huggingface",
+      "name": "HF Papers",
+      "url": "https://huggingface.co/papers",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "scholar",
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com",
+      "detail": "",
+      "status": "blocked",
+      "code": 403
+    },
+    {
+      "slug": "modelscope",
+      "name": "ModelScope 论文",
+      "url": "https://www.modelscope.cn/papers?page=1&type=hot",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "alphaxiv",
+      "name": "alphaXiv",
+      "url": "https://www.alphaxiv.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "claudecode",
+      "name": "Claude Code",
+      "url": "https://code.claude.com/docs/en/overview",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "codex",
+      "name": "OpenAI Codex",
+      "url": "https://openai.com/codex/",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "qwen",
+      "name": "Qwen 千问",
+      "url": "https://chat.qwen.ai",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "url": "https://www.deepseek.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "mimo",
+      "name": "小米 MiMo",
+      "url": "https://mimo.xiaomi.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "glm",
+      "name": "GLM 智谱",
+      "url": "https://chatglm.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "kimi",
+      "name": "Kimi",
+      "url": "https://www.kimi.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "minimax",
+      "name": "MiniMax",
+      "url": "https://www.minimax.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "mysql",
+      "name": "MySQL 官网",
+      "url": "https://www.mysql.com",
+      "detail": "",
+      "status": "blocked",
+      "code": 403
+    },
+    {
+      "slug": "redis",
+      "name": "Redis 官网",
+      "url": "https://redis.io",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "github",
+      "name": "GitHub",
+      "url": "https://github.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "python",
+      "name": "Python 官网",
+      "url": "https://www.python.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "java",
+      "name": "Java",
+      "url": "https://www.java.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "go",
+      "name": "Go",
+      "url": "https://go.dev",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "rust",
+      "name": "Rust",
+      "url": "https://www.rust-lang.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "kafka",
+      "name": "Apache Kafka",
+      "url": "https://kafka.apache.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "nginx",
+      "name": "Nginx",
+      "url": "https://nginx.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "rabbitmq",
+      "name": "RabbitMQ",
+      "url": "https://www.rabbitmq.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "docker",
+      "name": "Docker",
+      "url": "https://www.docker.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "url": "https://www.elastic.co/elasticsearch",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "url": "https://kubernetes.io",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "logstash",
+      "name": "Logstash",
+      "url": "https://www.elastic.co/logstash",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "tomcat",
+      "name": "Apache Tomcat",
+      "url": "https://tomcat.apache.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "fastapi",
+      "name": "FastAPI",
+      "url": "https://fastapi.tiangolo.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "flask",
+      "name": "Flask",
+      "url": "https://flask.palletsprojects.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "django",
+      "name": "Django",
+      "url": "https://www.djangoproject.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "vue",
+      "name": "Vue.js",
+      "url": "https://cn.vuejs.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "react",
+      "name": "React",
+      "url": "https://react.dev",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "leetcode",
+      "name": "力扣 LeetCode",
+      "url": "https://leetcode.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "nowcoder",
+      "name": "牛客网",
+      "url": "https://www.nowcoder.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "codetop",
+      "name": "CodeTop",
+      "url": "https://codetop.cc",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "pytest",
+      "name": "Pytest 官网",
+      "url": "https://docs.pytest.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "selenium",
+      "name": "Selenium 官网",
+      "url": "https://www.selenium.dev",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "testerhome",
+      "name": "测试之家 TesterHome",
+      "url": "https://testerhome.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "playwright",
+      "name": "Playwright 官网",
+      "url": "https://playwright.dev",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "jmeter",
+      "name": "Apache JMeter",
+      "url": "https://jmeter.apache.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "cnblogs",
+      "name": "博客园",
+      "url": "https://www.cnblogs.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "runoob",
+      "name": "菜鸟教程",
+      "url": "https://www.runoob.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "geektimedocs",
+      "name": "极客时间文档",
+      "url": "https://geektime-docs.netlify.app/ai-大数据/",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "dedao",
+      "name": "得到",
+      "url": "https://www.dedao.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "open163",
+      "name": "网易公开课",
+      "url": "https://open.163.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "geekbang",
+      "name": "极客时间",
+      "url": "https://time.geekbang.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "icourse",
+      "name": "大学 MOOC",
+      "url": "https://www.icourse163.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "ted",
+      "name": "TED",
+      "url": "https://www.ted.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "smartedu",
+      "name": "国家中小学智慧教育平台",
+      "url": "https://www.zxx.edu.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "imooc",
+      "name": "慕课网",
+      "url": "https://www.imooc.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "deeplearning",
+      "name": "DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/courses",
+      "detail": "",
+      "status": "blocked",
+      "code": 403
+    },
+    {
+      "slug": "nlc",
+      "name": "国家图书馆",
+      "url": "https://www.nlc.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "weread",
+      "name": "微信读书",
+      "url": "https://weread.qq.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "clcn",
+      "name": "首都图书馆",
+      "url": "https://www.clcn.net.cn",
+      "detail": "ETIMEDOUT",
+      "status": "unreachable",
+      "code": 0
+    },
+    {
+      "slug": "zhihu",
+      "name": "知乎",
+      "url": "https://www.zhihu.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "douban",
+      "name": "豆瓣",
+      "url": "https://www.douban.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "v2ex",
+      "name": "V2EX",
+      "url": "https://www.v2ex.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "reddit",
+      "name": "Reddit",
+      "url": "https://www.reddit.com",
+      "detail": "",
+      "status": "blocked",
+      "code": 403
+    },
+    {
+      "slug": "x",
+      "name": "X（原 Twitter）",
+      "url": "https://x.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "hn",
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "liaoxuefeng",
+      "name": "廖学峰官方网站",
+      "url": "https://www.liaoxuefeng.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "tencentdev",
+      "name": "腾讯云开发者社区",
+      "url": "https://cloud.tencent.com/developer",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "haoel",
+      "name": "酷壳 CoolShell · 左耳朵耗子",
+      "url": "https://coolshell.cn/",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "iconfont",
+      "name": "阿里图标库 Iconfont",
+      "url": "https://www.iconfont.cn",
+      "detail": "ETIMEDOUT",
+      "status": "unreachable",
+      "code": 0
+    },
+    {
+      "slug": "aliyundev",
+      "name": "阿里云开发者社区",
+      "url": "https://developer.aliyun.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "oschina",
+      "name": "开源中国 OSCHINA",
+      "url": "https://www.oschina.net",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "infoq",
+      "name": "InfoQ",
+      "url": "https://www.infoq.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "aihot",
+      "name": "AIHOT · AI 动态",
+      "url": "https://aihot.news/all",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "cnr",
+      "name": "央广网",
+      "url": "https://www.cnr.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "chinadaily",
+      "name": "中国日报中文网",
+      "url": "https://cn.chinadaily.com.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "qstheory",
+      "name": "求是网",
+      "url": "https://www.qstheory.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "cctv",
+      "name": "央视网",
+      "url": "https://www.cctv.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "tophub",
+      "name": "今日热榜",
+      "url": "https://tophub.today",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "tophubdev",
+      "name": "今日热榜 · 开发者",
+      "url": "https://tophub.today/c/developer",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "bilibili",
+      "name": "哔哩哔哩",
+      "url": "https://www.bilibili.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "newrank",
+      "name": "新榜",
+      "url": "https://www.newrank.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "appinn",
+      "name": "小众软件",
+      "url": "https://www.appinn.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "feigua",
+      "name": "飞瓜数据",
+      "url": "https://www.feigua.cn",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "chanmama",
+      "name": "蝉妈妈",
+      "url": "https://www.chanmama.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "folo",
+      "name": "Folo",
+      "url": "https://folo.is",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "paperswithcode",
+      "name": "Papers with Code",
+      "url": "https://paperswithcode.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "semanticscholar",
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    },
+    {
+      "slug": "openreview",
+      "name": "OpenReview",
+      "url": "https://openreview.org",
+      "detail": "ENOTFOUND",
+      "status": "unreachable",
+      "code": 0
+    },
+    {
+      "slug": "connectedpapers",
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com",
+      "detail": "",
+      "status": "ok",
+      "code": 200
+    }
+  ],
+  "dead": [
+    "clcn",
+    "iconfont",
+    "openreview"
+  ]
 }
