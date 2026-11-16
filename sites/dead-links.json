@@ -1,7 +1,7 @@
 {
   "_note": "站外导航死链检测结果，由 scripts/check-links.mjs（npm run links）生成，Actions 每周一自动跑并回提本文件，勿手改。status=dead/unreachable 的站在墙上标「404」角标；blocked 多为反爬拦截，不标。本地跑只会写 dead-links.local.json，不会动本文件。",
   "ranFrom": "github-actions",
-  "checkedAt": "2026-11-09",
+  "checkedAt": "2026-11-16",
   "results": [
     {
       "slug": "arxiv",
@@ -439,9 +439,9 @@
       "slug": "clcn",
       "name": "首都图书馆",
       "url": "https://www.clcn.net.cn",
-      "detail": "ETIMEDOUT",
-      "status": "unreachable",
-      "code": 0
+      "detail": "",
+      "status": "ok",
+      "code": 200
     },
     {
       "slug": "zhihu",
@@ -512,16 +512,16 @@
       "name": "酷壳 CoolShell · 左耳朵耗子",
       "url": "https://coolshell.cn/",
       "detail": "",
-      "status": "ok",
-      "code": 200
+      "status": "unknown",
+      "code": 522
     },
     {
       "slug": "iconfont",
       "name": "阿里图标库 Iconfont",
       "url": "https://www.iconfont.cn",
-      "detail": "ETIMEDOUT",
-      "status": "unreachable",
-      "code": 0
+      "detail": "",
+      "status": "ok",
+      "code": 200
     },
     {
       "slug": "aliyundev",
@@ -693,8 +693,6 @@
     }
   ],
   "dead": [
-    "clcn",
-    "iconfont",
     "openreview"
   ]
 }
