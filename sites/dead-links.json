@@ -1,7 +1,7 @@
 {
   "_note": "站外导航死链检测结果，由 scripts/check-links.mjs（npm run links）生成，Actions 每周一自动跑并回提本文件，勿手改。status=dead/unreachable 的站在墙上标「404」角标；blocked 多为反爬拦截，不标。本地跑只会写 dead-links.local.json，不会动本文件。",
   "ranFrom": "github-actions",
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "results": [
     {
       "slug": "arxiv",
@@ -24,8 +24,8 @@
       "name": "Google Scholar",
       "url": "https://scholar.google.com",
       "detail": "",
-      "status": "ok",
-      "code": 200
+      "status": "blocked",
+      "code": 403
     },
     {
       "slug": "modelscope",
@@ -416,8 +416,8 @@
       "name": "DeepLearning.AI",
       "url": "https://www.deeplearning.ai/courses",
       "detail": "",
-      "status": "ok",
-      "code": 200
+      "status": "blocked",
+      "code": 403
     },
     {
       "slug": "nlc",
@@ -439,7 +439,7 @@
       "slug": "clcn",
       "name": "首都图书馆",
       "url": "https://www.clcn.net.cn",
-      "detail": "UND_ERR_CONNECT_TIMEOUT",
+      "detail": "ETIMEDOUT",
       "status": "unreachable",
       "code": 0
     },
@@ -512,8 +512,8 @@
       "name": "酷壳 CoolShell · 左耳朵耗子",
       "url": "https://coolshell.cn/",
       "detail": "",
-      "status": "ok",
-      "code": 200
+      "status": "unknown",
+      "code": 522
     },
     {
       "slug": "iconfont",
